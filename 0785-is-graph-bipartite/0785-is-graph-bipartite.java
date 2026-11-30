@@ -17,7 +17,7 @@ class Solution {
                             q.add(j);
                             visited[j]=true;
                         }else{
-                            if(visited[j] && color[j]==col)return false;
+                            if(color[j]==col)return false;
                         }
                     }
                 }
