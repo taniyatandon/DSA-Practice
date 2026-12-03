@@ -30,6 +30,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0200-number-of-islands](https://github.com/taniyatandon/DSA-Practice/tree/master/0200-number-of-islands) |
 | [0215-kth-largest-element-in-an-array](https://github.com/taniyatandon/DSA-Practice/tree/master/0215-kth-largest-element-in-an-array) |
 | [0239-sliding-window-maximum](https://github.com/taniyatandon/DSA-Practice/tree/master/0239-sliding-window-maximum) |
+| [0410-split-array-largest-sum](https://github.com/taniyatandon/DSA-Practice/tree/master/0410-split-array-largest-sum) |
 | [0493-reverse-pairs](https://github.com/taniyatandon/DSA-Practice/tree/master/0493-reverse-pairs) |
 | [0542-01-matrix](https://github.com/taniyatandon/DSA-Practice/tree/master/0542-01-matrix) |
 | [0622-design-circular-queue](https://github.com/taniyatandon/DSA-Practice/tree/master/0622-design-circular-queue) |
@@ -91,6 +92,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0085-maximal-rectangle](https://github.com/taniyatandon/DSA-Practice/tree/master/0085-maximal-rectangle) |
 | [0118-pascals-triangle](https://github.com/taniyatandon/DSA-Practice/tree/master/0118-pascals-triangle) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/taniyatandon/DSA-Practice/tree/master/0124-binary-tree-maximum-path-sum) |
+| [0410-split-array-largest-sum](https://github.com/taniyatandon/DSA-Practice/tree/master/0410-split-array-largest-sum) |
 | [0542-01-matrix](https://github.com/taniyatandon/DSA-Practice/tree/master/0542-01-matrix) |
 | [0918-maximum-sum-circular-subarray](https://github.com/taniyatandon/DSA-Practice/tree/master/0918-maximum-sum-circular-subarray) |
 ## Matrix
@@ -389,6 +391,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0035-search-insert-position](https://github.com/taniyatandon/DSA-Practice/tree/master/0035-search-insert-position) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/taniyatandon/DSA-Practice/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0222-count-complete-tree-nodes](https://github.com/taniyatandon/DSA-Practice/tree/master/0222-count-complete-tree-nodes) |
+| [0410-split-array-largest-sum](https://github.com/taniyatandon/DSA-Practice/tree/master/0410-split-array-largest-sum) |
 | [0493-reverse-pairs](https://github.com/taniyatandon/DSA-Practice/tree/master/0493-reverse-pairs) |
 | [1004-max-consecutive-ones-iii](https://github.com/taniyatandon/DSA-Practice/tree/master/1004-max-consecutive-ones-iii) |
 ## Bit Manipulation
@@ -480,6 +483,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Prefix Sum
 |  |
 | ------- |
+| [0410-split-array-largest-sum](https://github.com/taniyatandon/DSA-Practice/tree/master/0410-split-array-largest-sum) |
 | [1004-max-consecutive-ones-iii](https://github.com/taniyatandon/DSA-Practice/tree/master/1004-max-consecutive-ones-iii) |
 ## Binary Indexed Tree
 |  |
@@ -505,4 +509,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/taniyatandon/DSA-Practice/tree/master/0011-container-with-most-water) |
+| [0410-split-array-largest-sum](https://github.com/taniyatandon/DSA-Practice/tree/master/0410-split-array-largest-sum) |
 <!---LeetCode Topics End-->
