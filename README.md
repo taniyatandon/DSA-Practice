@@ -431,6 +431,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/taniyatandon/DSA-Practice/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [0451-sort-characters-by-frequency](https://github.com/taniyatandon/DSA-Practice/tree/master/0451-sort-characters-by-frequency) |
 | [0692-top-k-frequent-words](https://github.com/taniyatandon/DSA-Practice/tree/master/0692-top-k-frequent-words) |
+| [1844-replace-all-digits-with-characters](https://github.com/taniyatandon/DSA-Practice/tree/master/1844-replace-all-digits-with-characters) |
 ## Binary Search Tree
 |  |
 | ------- |
