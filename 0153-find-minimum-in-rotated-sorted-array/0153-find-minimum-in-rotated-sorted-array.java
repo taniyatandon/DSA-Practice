@@ -1,19 +1,23 @@
+
 class Solution {
     public int findMin(int[] nums) {
-        int i=0;
-        int end=nums.length-1;
-        int ans=Integer.MAX_VALUE;
-        while(i<end){
-            if(nums[i]>nums[end]){
-                i++;
-            }else if(nums[i]<nums[end]){
-                end--;
-            }else{
-                ans=nums[i];
-                i++;
+        int start = 0;
+        int end = nums.length - 1;
+
+        while(start < end) {
+            int mid = start + (end - start) / 2;
+
+            if(nums[mid] > nums[end]) {
+                start = mid + 1;
+            }
+            else if(nums[mid] < nums[end]) {
+                end = mid;
+            }
+            else {
                 end--;
             }
         }
-        return nums[i];
+
+        return nums[start];
     }
 }
