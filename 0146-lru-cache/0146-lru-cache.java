@@ -1,23 +1,18 @@
-//head=most recently used
-//tail=least recently used
-
-
-// as head is -1,-1 so we are adding the nodes after head and removing before tail as tail is -1,-1
 class Node{
     int key;
+    int val;
     Node next;
     Node prev;
-    int val;
-    public Node(int key,int val){
-     this.key=key;
-     this.val=val;
+    Node(int key,int val){
+        this.key=key;
+        this.val=val;
     }
 }
 class LRUCache {
-    int capacity;
     Node head;
     Node tail;
-    HashMap<Integer,Node> mp=new HashMap<>();
+    int capacity;
+    Map<Integer,Node> mp=new HashMap<>();
     public LRUCache(int capacity) {
         this.capacity=capacity;
         head=new Node(-1,-1);
@@ -38,19 +33,20 @@ class LRUCache {
     
     public void put(int key, int value) {
         if(mp.containsKey(key)){
-            Node node = mp.get(key);
+            Node node=mp.get(key);
             delete(node);
             node.val=value;
             add(node);
-        }else{
+        }
+        else{
             if(mp.size()==capacity){
-                Node node=tail.prev;
-                delete(node);
-                mp.remove(node.key);
+                Node del=tail.prev;
+                delete(del);
+                mp.remove(del.key);
             }
-            Node node = new Node(key,value);
-            mp.put(key,node);
-            add(node);
+            Node newNode=new Node(key,value);
+            mp.put(key,newNode);
+            add(newNode);
         }
     }
     private void delete(Node node){
@@ -59,9 +55,9 @@ class LRUCache {
     }
     private void add(Node node){
         node.next=head.next;
-        node.prev=head;
         head.next.prev=node;
         head.next=node;
+        node.prev=head;
     }
 }
 
@@ -71,4 +67,3 @@ class LRUCache {
  * int param_1 = obj.get(key);
  * obj.put(key,value);
  */
- 
