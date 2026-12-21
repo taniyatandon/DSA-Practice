@@ -110,6 +110,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0118-pascals-triangle](https://github.com/taniyatandon/DSA-Practice/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/taniyatandon/DSA-Practice/tree/master/0119-pascals-triangle-ii) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/taniyatandon/DSA-Practice/tree/master/0124-binary-tree-maximum-path-sum) |
+| [0131-palindrome-partitioning](https://github.com/taniyatandon/DSA-Practice/tree/master/0131-palindrome-partitioning) |
 | [0410-split-array-largest-sum](https://github.com/taniyatandon/DSA-Practice/tree/master/0410-split-array-largest-sum) |
 | [0542-01-matrix](https://github.com/taniyatandon/DSA-Practice/tree/master/0542-01-matrix) |
 | [0918-maximum-sum-circular-subarray](https://github.com/taniyatandon/DSA-Practice/tree/master/0918-maximum-sum-circular-subarray) |
@@ -190,6 +191,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0040-combination-sum-ii](https://github.com/taniyatandon/DSA-Practice/tree/master/0040-combination-sum-ii) |
 | [0078-subsets](https://github.com/taniyatandon/DSA-Practice/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/taniyatandon/DSA-Practice/tree/master/0090-subsets-ii) |
+| [0131-palindrome-partitioning](https://github.com/taniyatandon/DSA-Practice/tree/master/0131-palindrome-partitioning) |
 ## Tree
 |  |
 | ------- |
@@ -446,6 +448,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0049-group-anagrams](https://github.com/taniyatandon/DSA-Practice/tree/master/0049-group-anagrams) |
 | [0072-edit-distance](https://github.com/taniyatandon/DSA-Practice/tree/master/0072-edit-distance) |
 | [0076-minimum-window-substring](https://github.com/taniyatandon/DSA-Practice/tree/master/0076-minimum-window-substring) |
+| [0131-palindrome-partitioning](https://github.com/taniyatandon/DSA-Practice/tree/master/0131-palindrome-partitioning) |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/taniyatandon/DSA-Practice/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [0451-sort-characters-by-frequency](https://github.com/taniyatandon/DSA-Practice/tree/master/0451-sort-characters-by-frequency) |
 | [0692-top-k-frequent-words](https://github.com/taniyatandon/DSA-Practice/tree/master/0692-top-k-frequent-words) |
