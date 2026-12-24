@@ -1,32 +1,34 @@
 class Solution {
     public int numIslands(char[][] grid) {
-        int count=0;
-        boolean[][] visited=new boolean[grid.length][grid[0].length];
-        int[] delRow = {-1, 1, 0, 0};
-        int[] delCol = {0, 0, -1, 1};
-        for(int i=0; i<grid.length; i++){
-            for(int j=0; j<grid[0].length; j++){
-                if(grid[i][j] == '1' && !visited[i][j]){
-                    count++;
-                    Queue<int[]>q=new LinkedList<>();
+        int n=grid.length;
+        int m=grid[0].length;
+        int islands=0;
+        int[] delrows=new int[]{1,0,-1,0};
+        int[] delcols=new int[]{0,-1,0,1};
+        boolean[][] visited=new boolean[n][m];
+        Queue<int[]> q=new LinkedList<>();
+        for(int i=0;i<n;i++){
+            for(int j=0;j<m;j++){
+                if(!visited[i][j] && grid[i][j]=='1'){
+                    q.add(new int[]{i,j});
                     visited[i][j]=true;
-                    q.add(new int[]{i, j});
+                    islands++;
                     while(!q.isEmpty()){
-                        int[] node = q.poll();
-                        int r = node[0];
-                        int c = node[1];
-                        for(int k=0; k<4; k++){
-                            int nr = r + delRow[k];
-                            int nc = c + delCol[k];
-                            if(nr >= 0 && nr < grid.length && nc >= 0 && nc < grid[0].length && grid[nr][nc] == '1' && !visited[nr][nc]) {
-                                    visited[nr][nc] = true;
-                                    q.add(new int[]{nr, nc});
+                        int[] node=q.poll();
+                        int r=node[0];
+                        int c=node[1];
+                        for(int k=0;k<4;k++){
+                            int row=r+delrows[k];
+                            int col=c+delcols[k];
+                            if(row>=0 && row<n && col>=0 && col<m && !visited[row][col] && grid[row][col]=='1'){
+                                q.add(new int[]{row,col});
+                                visited[row][col]=true;
                             }
                         }
                     }
                 }
             }
         }
-        return count;
+        return islands;
     }
 }
