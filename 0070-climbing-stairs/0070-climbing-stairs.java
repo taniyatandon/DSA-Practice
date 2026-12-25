@@ -1,15 +1,12 @@
 class Solution {
     public int climbStairs(int n) {
-        if(n<=2)return n;
-        int prev=1;
-        int next=2;
-        int i=0;
-        while(i<n-2){
-            int temp=prev+next;
-            prev=next;
-            next=temp;
-            i++;
+        if(n<=3)return n;
+        int[] dp=new int[n];
+        dp[0]=1;
+        dp[1]=2;
+        for(int i=2;i<n;i++){
+            dp[i]=dp[i-1]+dp[i-2];
         }
-        return next;
+        return dp[n-1];
     }
 }
