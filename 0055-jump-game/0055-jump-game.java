@@ -1,24 +1,21 @@
 class Solution {
     public boolean canJump(int[] nums) {
-        int[] dp = new int[nums.length];
-        Arrays.fill(dp, -1);
-        return solve(nums, 0, dp);
-    }
+        int n = nums.length;
+        int maxReach = 0;
 
-    private boolean solve(int[] nums, int i, int[] dp) {
-        if(i == nums.length - 1) return true;
-        if(i >= nums.length) return false;
+        for (int i = 0; i < n; i++) {
 
-        if(dp[i] != -1) return dp[i] == 1;
+            if (i > maxReach) {
+                return false;
+            }
 
-        for(int j = i + 1; j <= Math.min(nums.length - 1, i + nums[i]); j++) {
-            if(solve(nums, j, dp)) {
-                dp[i] = 1;
+            maxReach = Math.max(maxReach, i + nums[i]);
+
+            if (maxReach >= n - 1) {
                 return true;
             }
         }
 
-        dp[i] = 0;
-        return false;
+        return true;
     }
 }
