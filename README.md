@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0042-trapping-rain-water](https://github.com/taniyatandon/DSA-Practice/tree/master/0042-trapping-rain-water) |
 | [0049-group-anagrams](https://github.com/taniyatandon/DSA-Practice/tree/master/0049-group-anagrams) |
 | [0053-maximum-subarray](https://github.com/taniyatandon/DSA-Practice/tree/master/0053-maximum-subarray) |
+| [0055-jump-game](https://github.com/taniyatandon/DSA-Practice/tree/master/0055-jump-game) |
 | [0073-set-matrix-zeroes](https://github.com/taniyatandon/DSA-Practice/tree/master/0073-set-matrix-zeroes) |
 | [0075-sort-colors](https://github.com/taniyatandon/DSA-Practice/tree/master/0075-sort-colors) |
 | [0078-subsets](https://github.com/taniyatandon/DSA-Practice/tree/master/0078-subsets) |
@@ -106,6 +107,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0022-generate-parentheses](https://github.com/taniyatandon/DSA-Practice/tree/master/0022-generate-parentheses) |
 | [0042-trapping-rain-water](https://github.com/taniyatandon/DSA-Practice/tree/master/0042-trapping-rain-water) |
 | [0053-maximum-subarray](https://github.com/taniyatandon/DSA-Practice/tree/master/0053-maximum-subarray) |
+| [0055-jump-game](https://github.com/taniyatandon/DSA-Practice/tree/master/0055-jump-game) |
 | [0070-climbing-stairs](https://github.com/taniyatandon/DSA-Practice/tree/master/0070-climbing-stairs) |
 | [0072-edit-distance](https://github.com/taniyatandon/DSA-Practice/tree/master/0072-edit-distance) |
 | [0085-maximal-rectangle](https://github.com/taniyatandon/DSA-Practice/tree/master/0085-maximal-rectangle) |
@@ -562,6 +564,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/taniyatandon/DSA-Practice/tree/master/0011-container-with-most-water) |
+| [0055-jump-game](https://github.com/taniyatandon/DSA-Practice/tree/master/0055-jump-game) |
 | [0410-split-array-largest-sum](https://github.com/taniyatandon/DSA-Practice/tree/master/0410-split-array-largest-sum) |
 ## Floyd's Cycle Finding Algorithm
 |  |
