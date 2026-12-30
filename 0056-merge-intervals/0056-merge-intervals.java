@@ -2,17 +2,15 @@
 class Solution {
     public int[][] merge(int[][] intervals) {
         Arrays.sort(intervals,(a,b)->a[0]-b[0]);
-
-        List<int[]> ans=new ArrayList<>();
-
+        List<int[]> arr=new ArrayList<>();
         for(int[] interval:intervals){
-            if(ans.isEmpty() || ans.get(ans.size()-1)[1]<interval[0]){
-                ans.add(interval);
-            }else{
-                ans.get(ans.size()-1)[1]=Math.max(ans.get(ans.size()-1)[1],interval[1]);
+            if(arr.isEmpty() || arr.get(arr.size()-1)[1]<interval[0]){
+                arr.add(interval);
+            }
+            else{
+                arr.get(arr.size()-1)[1]=Math.max(arr.get(arr.size()-1)[1],interval[1]);
             }
         }
-
-        return ans.toArray(new int[ans.size()][]);
+        return arr.toArray(new int[arr.size()][]);
     }
 }
